@@ -101851,3 +101851,89 @@ data,ambito,area,carburante,erogazione,prezzo,data_fonte
 2026-12-03,stradale,Veneto,GPL,SERVITO,0.854,mimit
 2026-12-03,stradale,Veneto,Gasolio,SELF,2.173,mimit
 2026-12-03,stradale,Veneto,Metano,SERVITO,2.213,mimit
+2026-12-04,autostradale,Italia,Benzina,SELF,1.935,mimit
+2026-12-04,autostradale,Italia,GPL,SERVITO,0.939,mimit
+2026-12-04,autostradale,Italia,Gasolio,SELF,2.215,mimit
+2026-12-04,autostradale,Italia,Metano,SERVITO,2.134,mimit
+2026-12-04,stradale,Abruzzo,Benzina,SELF,1.907,mimit
+2026-12-04,stradale,Abruzzo,GPL,SERVITO,0.845,mimit
+2026-12-04,stradale,Abruzzo,Gasolio,SELF,2.180,mimit
+2026-12-04,stradale,Abruzzo,Metano,SERVITO,2.143,mimit
+2026-12-04,stradale,Basilicata,Benzina,SELF,1.926,mimit
+2026-12-04,stradale,Basilicata,GPL,SERVITO,0.834,mimit
+2026-12-04,stradale,Basilicata,Gasolio,SELF,2.194,mimit
+2026-12-04,stradale,Basilicata,Metano,SERVITO,2.060,mimit
+2026-12-04,stradale,Bolzano,Benzina,SELF,1.915,mimit
+2026-12-04,stradale,Bolzano,GPL,SERVITO,0.913,mimit
+2026-12-04,stradale,Bolzano,Gasolio,SELF,2.193,mimit
+2026-12-04,stradale,Bolzano,Metano,SERVITO,2.198,mimit
+2026-12-04,stradale,Calabria,Benzina,SELF,1.912,mimit
+2026-12-04,stradale,Calabria,GPL,SERVITO,0.861,mimit
+2026-12-04,stradale,Calabria,Gasolio,SELF,2.189,mimit
+2026-12-04,stradale,Calabria,Metano,SERVITO,2.205,mimit
+2026-12-04,stradale,Campania,Benzina,SELF,1.897,mimit
+2026-12-04,stradale,Campania,GPL,SERVITO,0.809,mimit
+2026-12-04,stradale,Campania,Gasolio,SELF,2.167,mimit
+2026-12-04,stradale,Campania,Metano,SERVITO,2.065,mimit
+2026-12-04,stradale,Emilia Romagna,Benzina,SELF,1.896,mimit
+2026-12-04,stradale,Emilia Romagna,GPL,SERVITO,0.845,mimit
+2026-12-04,stradale,Emilia Romagna,Gasolio,SELF,2.177,mimit
+2026-12-04,stradale,Emilia Romagna,Metano,SERVITO,2.198,mimit
+2026-12-04,stradale,Friuli Venezia Giulia,Benzina,SELF,1.897,mimit
+2026-12-04,stradale,Friuli Venezia Giulia,GPL,SERVITO,0.848,mimit
+2026-12-04,stradale,Friuli Venezia Giulia,Gasolio,SELF,2.180,mimit
+2026-12-04,stradale,Friuli Venezia Giulia,Metano,SERVITO,2.244,mimit
+2026-12-04,stradale,Lazio,Benzina,SELF,1.907,mimit
+2026-12-04,stradale,Lazio,GPL,SERVITO,0.830,mimit
+2026-12-04,stradale,Lazio,Gasolio,SELF,2.175,mimit
+2026-12-04,stradale,Lazio,Metano,SERVITO,2.229,mimit
+2026-12-04,stradale,Liguria,Benzina,SELF,1.900,mimit
+2026-12-04,stradale,Liguria,GPL,SERVITO,0.899,mimit
+2026-12-04,stradale,Liguria,Gasolio,SELF,2.174,mimit
+2026-12-04,stradale,Liguria,Metano,SERVITO,2.180,mimit
+2026-12-04,stradale,Lombardia,Benzina,SELF,1.890,mimit
+2026-12-04,stradale,Lombardia,GPL,SERVITO,0.843,mimit
+2026-12-04,stradale,Lombardia,Gasolio,SELF,2.172,mimit
+2026-12-04,stradale,Lombardia,Metano,SERVITO,2.117,mimit
+2026-12-04,stradale,Marche,Benzina,SELF,1.906,mimit
+2026-12-04,stradale,Marche,GPL,SERVITO,0.871,mimit
+2026-12-04,stradale,Marche,Gasolio,SELF,2.176,mimit
+2026-12-04,stradale,Marche,Metano,SERVITO,2.175,mimit
+2026-12-04,stradale,Molise,Benzina,SELF,1.918,mimit
+2026-12-04,stradale,Molise,GPL,SERVITO,0.856,mimit
+2026-12-04,stradale,Molise,Gasolio,SELF,2.189,mimit
+2026-12-04,stradale,Molise,Metano,SERVITO,2.134,mimit
+2026-12-04,stradale,Piemonte,Benzina,SELF,1.897,mimit
+2026-12-04,stradale,Piemonte,GPL,SERVITO,0.834,mimit
+2026-12-04,stradale,Piemonte,Gasolio,SELF,2.177,mimit
+2026-12-04,stradale,Piemonte,Metano,SERVITO,2.095,mimit
+2026-12-04,stradale,Puglia,Benzina,SELF,1.911,mimit
+2026-12-04,stradale,Puglia,GPL,SERVITO,0.818,mimit
+2026-12-04,stradale,Puglia,Gasolio,SELF,2.179,mimit
+2026-12-04,stradale,Puglia,Metano,SERVITO,2.145,mimit
+2026-12-04,stradale,Sardegna,Benzina,SELF,1.911,mimit
+2026-12-04,stradale,Sardegna,GPL,SERVITO,0.898,mimit
+2026-12-04,stradale,Sardegna,Gasolio,SELF,2.185,mimit
+2026-12-04,stradale,Sicilia,Benzina,SELF,1.909,mimit
+2026-12-04,stradale,Sicilia,GPL,SERVITO,0.866,mimit
+2026-12-04,stradale,Sicilia,Gasolio,SELF,2.179,mimit
+2026-12-04,stradale,Sicilia,Metano,SERVITO,2.280,mimit
+2026-12-04,stradale,Toscana,Benzina,SELF,1.903,mimit
+2026-12-04,stradale,Toscana,GPL,SERVITO,0.843,mimit
+2026-12-04,stradale,Toscana,Gasolio,SELF,2.179,mimit
+2026-12-04,stradale,Toscana,Metano,SERVITO,2.209,mimit
+2026-12-04,stradale,Trento,Benzina,SELF,1.904,mimit
+2026-12-04,stradale,Trento,GPL,SERVITO,0.868,mimit
+2026-12-04,stradale,Trento,Gasolio,SELF,2.184,mimit
+2026-12-04,stradale,Trento,Metano,SERVITO,2.304,mimit
+2026-12-04,stradale,Umbria,Benzina,SELF,1.913,mimit
+2026-12-04,stradale,Umbria,GPL,SERVITO,0.855,mimit
+2026-12-04,stradale,Umbria,Gasolio,SELF,2.179,mimit
+2026-12-04,stradale,Umbria,Metano,SERVITO,2.193,mimit
+2026-12-04,stradale,Valle d'Aosta,Benzina,SELF,1.912,mimit
+2026-12-04,stradale,Valle d'Aosta,GPL,SERVITO,0.929,mimit
+2026-12-04,stradale,Valle d'Aosta,Gasolio,SELF,2.186,mimit
+2026-12-04,stradale,Veneto,Benzina,SELF,1.889,mimit
+2026-12-04,stradale,Veneto,GPL,SERVITO,0.853,mimit
+2026-12-04,stradale,Veneto,Gasolio,SELF,2.171,mimit
+2026-12-04,stradale,Veneto,Metano,SERVITO,2.212,mimit

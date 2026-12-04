@@ -1,83 +1,83 @@
 REGIONE,TIPOLOGIA,EROGAZIONE,PREZZO MEDIO
-Abruzzo,Gasolio,SELF,2.181
-Abruzzo,Benzina,SELF,1.909
-Abruzzo,GPL,SERVITO,0.846
-Abruzzo,Metano,SERVITO,2.144
-Basilicata,Gasolio,SELF,2.196
-Basilicata,Benzina,SELF,1.929
+Abruzzo,Gasolio,SELF,2.180
+Abruzzo,Benzina,SELF,1.907
+Abruzzo,GPL,SERVITO,0.845
+Abruzzo,Metano,SERVITO,2.143
+Basilicata,Gasolio,SELF,2.194
+Basilicata,Benzina,SELF,1.926
 Basilicata,GPL,SERVITO,0.834
 Basilicata,Metano,SERVITO,2.060
-Bolzano,Gasolio,SELF,2.196
-Bolzano,Benzina,SELF,1.917
-Bolzano,GPL,SERVITO,0.911
+Bolzano,Gasolio,SELF,2.193
+Bolzano,Benzina,SELF,1.915
+Bolzano,GPL,SERVITO,0.913
 Bolzano,Metano,SERVITO,2.198
-Calabria,Gasolio,SELF,2.190
-Calabria,Benzina,SELF,1.916
-Calabria,GPL,SERVITO,0.862
-Calabria,Metano,SERVITO,2.195
-Campania,Gasolio,SELF,2.168
-Campania,Benzina,SELF,1.900
+Calabria,Gasolio,SELF,2.189
+Calabria,Benzina,SELF,1.912
+Calabria,GPL,SERVITO,0.861
+Calabria,Metano,SERVITO,2.205
+Campania,Gasolio,SELF,2.167
+Campania,Benzina,SELF,1.897
 Campania,GPL,SERVITO,0.809
-Campania,Metano,SERVITO,2.064
-Emilia Romagna,Gasolio,SELF,2.178
-Emilia Romagna,Benzina,SELF,1.898
+Campania,Metano,SERVITO,2.065
+Emilia Romagna,Gasolio,SELF,2.177
+Emilia Romagna,Benzina,SELF,1.896
 Emilia Romagna,GPL,SERVITO,0.845
-Emilia Romagna,Metano,SERVITO,2.196
-Friuli Venezia Giulia,Gasolio,SELF,2.182
-Friuli Venezia Giulia,Benzina,SELF,1.900
-Friuli Venezia Giulia,GPL,SERVITO,0.846
+Emilia Romagna,Metano,SERVITO,2.198
+Friuli Venezia Giulia,Gasolio,SELF,2.180
+Friuli Venezia Giulia,Benzina,SELF,1.897
+Friuli Venezia Giulia,GPL,SERVITO,0.848
 Friuli Venezia Giulia,Metano,SERVITO,2.244
-Lazio,Gasolio,SELF,2.177
-Lazio,Benzina,SELF,1.910
+Lazio,Gasolio,SELF,2.175
+Lazio,Benzina,SELF,1.907
 Lazio,GPL,SERVITO,0.830
-Lazio,Metano,SERVITO,2.227
-Liguria,Gasolio,SELF,2.177
-Liguria,Benzina,SELF,1.905
+Lazio,Metano,SERVITO,2.229
+Liguria,Gasolio,SELF,2.174
+Liguria,Benzina,SELF,1.900
 Liguria,GPL,SERVITO,0.899
 Liguria,Metano,SERVITO,2.180
-Lombardia,Gasolio,SELF,2.173
-Lombardia,Benzina,SELF,1.892
-Lombardia,GPL,SERVITO,0.844
-Lombardia,Metano,SERVITO,2.115
-Marche,Gasolio,SELF,2.177
-Marche,Benzina,SELF,1.908
-Marche,GPL,SERVITO,0.872
+Lombardia,Gasolio,SELF,2.172
+Lombardia,Benzina,SELF,1.890
+Lombardia,GPL,SERVITO,0.843
+Lombardia,Metano,SERVITO,2.117
+Marche,Gasolio,SELF,2.176
+Marche,Benzina,SELF,1.906
+Marche,GPL,SERVITO,0.871
 Marche,Metano,SERVITO,2.175
-Molise,Gasolio,SELF,2.192
-Molise,Benzina,SELF,1.920
-Molise,GPL,SERVITO,0.857
+Molise,Gasolio,SELF,2.189
+Molise,Benzina,SELF,1.918
+Molise,GPL,SERVITO,0.856
 Molise,Metano,SERVITO,2.134
-Piemonte,Gasolio,SELF,2.178
-Piemonte,Benzina,SELF,1.900
+Piemonte,Gasolio,SELF,2.177
+Piemonte,Benzina,SELF,1.897
 Piemonte,GPL,SERVITO,0.834
 Piemonte,Metano,SERVITO,2.095
-Puglia,Gasolio,SELF,2.181
-Puglia,Benzina,SELF,1.913
+Puglia,Gasolio,SELF,2.179
+Puglia,Benzina,SELF,1.911
 Puglia,GPL,SERVITO,0.818
-Puglia,Metano,SERVITO,2.144
-Sardegna,Gasolio,SELF,2.186
-Sardegna,Benzina,SELF,1.915
+Puglia,Metano,SERVITO,2.145
+Sardegna,Gasolio,SELF,2.185
+Sardegna,Benzina,SELF,1.911
 Sardegna,GPL,SERVITO,0.898
-Sicilia,Gasolio,SELF,2.181
-Sicilia,Benzina,SELF,1.912
-Sicilia,GPL,SERVITO,0.867
+Sicilia,Gasolio,SELF,2.179
+Sicilia,Benzina,SELF,1.909
+Sicilia,GPL,SERVITO,0.866
 Sicilia,Metano,SERVITO,2.280
-Toscana,Gasolio,SELF,2.181
-Toscana,Benzina,SELF,1.905
+Toscana,Gasolio,SELF,2.179
+Toscana,Benzina,SELF,1.903
 Toscana,GPL,SERVITO,0.843
-Toscana,Metano,SERVITO,2.207
-Trento,Gasolio,SELF,2.187
-Trento,Benzina,SELF,1.907
-Trento,GPL,SERVITO,0.869
-Trento,Metano,SERVITO,2.279
-Umbria,Gasolio,SELF,2.181
-Umbria,Benzina,SELF,1.916
+Toscana,Metano,SERVITO,2.209
+Trento,Gasolio,SELF,2.184
+Trento,Benzina,SELF,1.904
+Trento,GPL,SERVITO,0.868
+Trento,Metano,SERVITO,2.304
+Umbria,Gasolio,SELF,2.179
+Umbria,Benzina,SELF,1.913
 Umbria,GPL,SERVITO,0.855
-Umbria,Metano,SERVITO,2.184
-Valle d'Aosta,Gasolio,SELF,2.189
-Valle d'Aosta,Benzina,SELF,1.915
+Umbria,Metano,SERVITO,2.193
+Valle d'Aosta,Gasolio,SELF,2.186
+Valle d'Aosta,Benzina,SELF,1.912
 Valle d'Aosta,GPL,SERVITO,0.929
-Veneto,Gasolio,SELF,2.173
-Veneto,Benzina,SELF,1.892
-Veneto,GPL,SERVITO,0.854
-Veneto,Metano,SERVITO,2.213
+Veneto,Gasolio,SELF,2.171
+Veneto,Benzina,SELF,1.889
+Veneto,GPL,SERVITO,0.853
+Veneto,Metano,SERVITO,2.212
