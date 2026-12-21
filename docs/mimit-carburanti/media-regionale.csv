@@ -1,83 +1,83 @@
 REGIONE,TIPOLOGIA,EROGAZIONE,PREZZO MEDIO
-Abruzzo,Gasolio,SELF,2.140
-Abruzzo,Benzina,SELF,1.877
+Abruzzo,Gasolio,SELF,2.138
+Abruzzo,Benzina,SELF,1.876
 Abruzzo,GPL,SERVITO,0.839
-Abruzzo,Metano,SERVITO,2.121
-Basilicata,Gasolio,SELF,2.138
-Basilicata,Benzina,SELF,1.897
+Abruzzo,Metano,SERVITO,2.116
+Basilicata,Gasolio,SELF,2.136
+Basilicata,Benzina,SELF,1.896
 Basilicata,GPL,SERVITO,0.835
 Basilicata,Metano,SERVITO,2.060
-Bolzano,Gasolio,SELF,2.148
-Bolzano,Benzina,SELF,1.885
-Bolzano,GPL,SERVITO,0.909
+Bolzano,Gasolio,SELF,2.145
+Bolzano,Benzina,SELF,1.883
+Bolzano,GPL,SERVITO,0.905
 Bolzano,Metano,SERVITO,2.208
-Calabria,Gasolio,SELF,2.146
-Calabria,Benzina,SELF,1.881
-Calabria,GPL,SERVITO,0.859
-Calabria,Metano,SERVITO,2.189
-Campania,Gasolio,SELF,2.115
-Campania,Benzina,SELF,1.865
+Calabria,Gasolio,SELF,2.143
+Calabria,Benzina,SELF,1.879
+Calabria,GPL,SERVITO,0.858
+Calabria,Metano,SERVITO,2.187
+Campania,Gasolio,SELF,2.112
+Campania,Benzina,SELF,1.863
 Campania,GPL,SERVITO,0.805
-Campania,Metano,SERVITO,2.052
-Emilia Romagna,Gasolio,SELF,2.132
-Emilia Romagna,Benzina,SELF,1.864
+Campania,Metano,SERVITO,2.051
+Emilia Romagna,Gasolio,SELF,2.130
+Emilia Romagna,Benzina,SELF,1.862
 Emilia Romagna,GPL,SERVITO,0.841
 Emilia Romagna,Metano,SERVITO,2.151
-Friuli Venezia Giulia,Gasolio,SELF,2.140
-Friuli Venezia Giulia,Benzina,SELF,1.875
-Friuli Venezia Giulia,GPL,SERVITO,0.843
+Friuli Venezia Giulia,Gasolio,SELF,2.139
+Friuli Venezia Giulia,Benzina,SELF,1.874
+Friuli Venezia Giulia,GPL,SERVITO,0.844
 Friuli Venezia Giulia,Metano,SERVITO,2.247
-Lazio,Gasolio,SELF,2.134
-Lazio,Benzina,SELF,1.873
+Lazio,Gasolio,SELF,2.132
+Lazio,Benzina,SELF,1.871
 Lazio,GPL,SERVITO,0.823
-Lazio,Metano,SERVITO,2.231
-Liguria,Gasolio,SELF,2.134
-Liguria,Benzina,SELF,1.868
+Lazio,Metano,SERVITO,2.236
+Liguria,Gasolio,SELF,2.132
+Liguria,Benzina,SELF,1.866
 Liguria,GPL,SERVITO,0.896
 Liguria,Metano,SERVITO,2.162
-Lombardia,Gasolio,SELF,2.121
-Lombardia,Benzina,SELF,1.856
+Lombardia,Gasolio,SELF,2.120
+Lombardia,Benzina,SELF,1.855
 Lombardia,GPL,SERVITO,0.840
 Lombardia,Metano,SERVITO,2.120
-Marche,Gasolio,SELF,2.135
-Marche,Benzina,SELF,1.871
-Marche,GPL,SERVITO,0.869
-Marche,Metano,SERVITO,2.166
-Molise,Gasolio,SELF,2.150
-Molise,Benzina,SELF,1.891
+Marche,Gasolio,SELF,2.133
+Marche,Benzina,SELF,1.870
+Marche,GPL,SERVITO,0.870
+Marche,Metano,SERVITO,2.164
+Molise,Gasolio,SELF,2.148
+Molise,Benzina,SELF,1.889
 Molise,GPL,SERVITO,0.846
 Molise,Metano,SERVITO,2.134
-Piemonte,Gasolio,SELF,2.130
-Piemonte,Benzina,SELF,1.862
+Piemonte,Gasolio,SELF,2.128
+Piemonte,Benzina,SELF,1.861
 Piemonte,GPL,SERVITO,0.833
-Piemonte,Metano,SERVITO,2.077
-Puglia,Gasolio,SELF,2.127
-Puglia,Benzina,SELF,1.876
+Piemonte,Metano,SERVITO,2.097
+Puglia,Gasolio,SELF,2.124
+Puglia,Benzina,SELF,1.874
 Puglia,GPL,SERVITO,0.812
-Puglia,Metano,SERVITO,2.128
-Sardegna,Gasolio,SELF,2.143
-Sardegna,Benzina,SELF,1.880
+Puglia,Metano,SERVITO,2.127
+Sardegna,Gasolio,SELF,2.140
+Sardegna,Benzina,SELF,1.878
 Sardegna,GPL,SERVITO,0.896
-Sicilia,Gasolio,SELF,2.136
-Sicilia,Benzina,SELF,1.875
+Sicilia,Gasolio,SELF,2.134
+Sicilia,Benzina,SELF,1.874
 Sicilia,GPL,SERVITO,0.865
 Sicilia,Metano,SERVITO,2.253
-Toscana,Gasolio,SELF,2.134
-Toscana,Benzina,SELF,1.875
+Toscana,Gasolio,SELF,2.133
+Toscana,Benzina,SELF,1.874
 Toscana,GPL,SERVITO,0.842
 Toscana,Metano,SERVITO,2.192
-Trento,Gasolio,SELF,2.138
-Trento,Benzina,SELF,1.871
+Trento,Gasolio,SELF,2.135
+Trento,Benzina,SELF,1.869
 Trento,GPL,SERVITO,0.873
 Trento,Metano,SERVITO,2.250
-Umbria,Gasolio,SELF,2.142
-Umbria,Benzina,SELF,1.882
+Umbria,Gasolio,SELF,2.140
+Umbria,Benzina,SELF,1.881
 Umbria,GPL,SERVITO,0.856
-Umbria,Metano,SERVITO,2.179
-Valle d'Aosta,Gasolio,SELF,2.149
-Valle d'Aosta,Benzina,SELF,1.878
+Umbria,Metano,SERVITO,2.177
+Valle d'Aosta,Gasolio,SELF,2.146
+Valle d'Aosta,Benzina,SELF,1.876
 Valle d'Aosta,GPL,SERVITO,0.919
-Veneto,Gasolio,SELF,2.125
-Veneto,Benzina,SELF,1.859
-Veneto,GPL,SERVITO,0.852
+Veneto,Gasolio,SELF,2.123
+Veneto,Benzina,SELF,1.857
+Veneto,GPL,SERVITO,0.853
 Veneto,Metano,SERVITO,2.194
